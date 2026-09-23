@@ -21,8 +21,7 @@ try {
         FROM dresses d 
         LEFT JOIN categories c ON d.category_id = c.category_id 
         WHERE d.availability = 'available' 
-        ORDER BY d.created_at DESC 
-        LIMIT 6
+        ORDER BY d.dress_id ASC
     ");
     $trendingDresses = $stmt->fetchAll();
 
