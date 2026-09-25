@@ -44,7 +44,7 @@ if (isset($_SESSION['user_id'])) {
         <div class="hero-editorial-card">
             <!-- Hero Background Image Slider -->
             <div class="hero-slider" id="heroSlider">
-                <div class="hero-slide active" style="background-image: url('assets/images/hero_slide_1.jpg?v=3.0');"></div>
+                <div class="hero-slide active" style="background-image: url('assets/images/hero_slide_1.jpg');"></div>
                 <div class="hero-slide" style="background-image: url('assets/images/hero_slide_2.jpg?v=3.0');"></div>
                 <div class="hero-slide" style="background-image: url('assets/images/hero_slide_3.jpg?v=3.0');"></div>
                 <div class="hero-slide" style="background-image: url('assets/images/hero_slide_4.jpg?v=3.0');"></div>
